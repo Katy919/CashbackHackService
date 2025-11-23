@@ -4,7 +4,7 @@ package ru.netology.service;
 import org.testng.annotations.Test;
 import static org.testng.Assert.assertEquals;
 
-class CashbackHackServiceTest {
+public class CashbackHackServiceTest {
 
     @Test
    public void shouldReturn100WhenAmount900() {
