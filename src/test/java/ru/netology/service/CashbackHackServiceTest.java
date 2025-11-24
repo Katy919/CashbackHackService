@@ -1,10 +1,7 @@
 package ru.netology.service;
 
-
-import org.junit.Assert;
-import org.junit.Test;
-
-import static org.junit.Assert.assertEquals;
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
 
 public class CashbackHackServiceTest {
 
@@ -15,7 +12,7 @@ public class CashbackHackServiceTest {
         int expected = 100;
 
         int actual = service.remain(amount);
-        Assert.assertEquals(expected, actual);
+        Assertions.assertEquals(expected, actual);
     }
 
     @Test
@@ -26,6 +23,6 @@ public class CashbackHackServiceTest {
 
         int actual = service.remain(amount);
 
-        Assert.assertEquals(expected, actual);
+        Assertions.assertEquals(expected, actual);
     }
 }
