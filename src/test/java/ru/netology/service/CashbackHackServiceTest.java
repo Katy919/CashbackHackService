@@ -1,20 +1,19 @@
 package ru.netology.service;
 
-
+import org.testng.Assert;
 import org.testng.annotations.Test;
-import static org.testng.Assert.assertEquals;
 
 public class CashbackHackServiceTest {
 
     @Test
-   public void shouldReturn100WhenAmount900() {
+    public void shouldReturn100WhenAmount900() {
         CashbackHackService service = new CashbackHackService();
         int amount = 900;
         int expected = 100;
 
         int actual = service.remain(amount);
 
-        assertEquals(actual, expected);
+        Assert.assertEquals(expected, actual);
     }
 
     @Test
@@ -25,6 +24,6 @@ public class CashbackHackServiceTest {
 
         int actual = service.remain(amount);
 
-        assertEquals(actual, expected);
+        Assert.assertEquals(expected, actual);
     }
 }
